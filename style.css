@@ -1,0 +1,48 @@
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+.bolo{
+     max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+} 
+.bayn{ 
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #757575;
+}
+.rost{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    font-size: 16px;
+    font-weight: 500;
+}
+.rosr p{
+    color: #333333;
+}
+.rost button{
+    background-color: #8BAC3E;
+    color: white;
+    cursor: pointer;
+    border-radius: 100px;
+    border: none;
+    width: 150px;
+    height: 40px;
+}
+@media(max-width: 550px){
+    .bayn{
+        display: none;
+    }
+    .masuc{
+        display: none;
+    }
+    
+}
