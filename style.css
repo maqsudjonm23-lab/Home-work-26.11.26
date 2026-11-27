@@ -120,3 +120,183 @@
         padding-bottom: 30px;
     }
 }
+
+.browser{
+    max-width: 1200px;
+    margin: auto;
+    font-size: 49px;
+    font-weight: 500;
+    padding-bottom: 30px;
+}
+.rece{
+    color: #8BAC3E;
+}
+.section3{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 70px;
+    padding-bottom: 50px;
+}
+.section3 p{
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333333;
+    text-align: center;
+    gap: 50px;
+}
+.q1{
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+
+}
+.cupcake{
+    width: 19%;
+    height: 200px;
+    background-color: #F0FEEB;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+
+}
+.png1{
+padding-left: 100px;
+padding-top: 20px;
+}
+
+.pizza{
+    width: 19%;
+    height: 230px;
+    background-color: #E6F3F5;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+
+}
+.png1{
+padding-left: 100px;
+padding-top: 20px;
+}
+
+.kebab{
+    width: 19%;
+    height: 200px;
+    background-color: #EAEEFA;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+
+}
+.png1{
+padding-left: 100px;
+padding-top: 20px;
+}
+
+.salmon{
+    width: 19%;
+    height: 200px;
+    background-color: #F9EEF3;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+
+}
+.png1{
+padding-left: 100px;
+padding-top: 20px;
+}
+
+.doug{
+    width: 19%;
+    height: 200px;
+    background-color: #F3F7D9;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+
+}
+.png1{
+padding-left: 100px;
+padding-top: 20px;
+}
+.png2{
+
+ padding-left: 100px;
+padding-top: 20px; 
+}
+.png3{
+padding-left: 100px;
+padding-top: 20px;
+}
+.png4{
+padding-left: 100px;
+padding-top: 20px;
+}
+.png5{
+padding-left: 100px;
+padding-top: 20px;
+}
+.chp{
+    max-width: 1200px;
+    margin: auto;
+    text-align: end;
+}
+.kalon{
+    width: 120px;
+    height: 50px;
+    gap: 20px;
+    background-color: #8BAC3E;
+    color: whitesmoke;
+    border-radius: 100px;
+    align-items: center;
+    border: none;
+}
+
+@media(max-width: 550px){
+    .browser{
+        font-size: 38px;
+        padding-top: 50px;
+    }
+    .section3{
+        padding-bottom: 60px;
+    }
+    .cupcake{
+        width: 45%;
+        padding-left: 20px;
+    }
+    .png1{
+        margin-left: -40px;
+    }
+    .pizza{
+        display: none;
+    }
+    .png2{
+        display: none;
+    }
+    .doug{
+        display: none;
+    }
+    .png5{
+        display: none;
+    }
+    .kebab{
+        width: 45%;
+    }
+    .png3{
+        margin-left: -40px;
+    }
+    .png4{
+        display: none;
+    }
+    .salmon{
+        display: none;
+    }
+    .kalon{
+        display: none;
+    }
+}
+
+
+
